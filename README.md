@@ -19,5 +19,5 @@ crowdsec-custom-bouncer will periodically fetch new and expired/removed decision
 
 ## Installation
 
-Please follow the [official documentation](https://doc.crowdsec.net/docs/bouncers/custom).
+Please follow the [official documentation](https://doc.crowdsec.net/u/bouncers/custom/).
 
